@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /generar.py
+Disallow: /README.md
+
+Sitemap: https://info.falta1.net/sitemap.xml
